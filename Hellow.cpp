@@ -2,19 +2,17 @@
 
 int main()
 {
-	int x =666;
-	int f;
-	
-	do{
-	scanf("%d",&f);
-	if(f>x){
-		printf("大了\n");
-	}else if(f<x){
-		printf("小了\n");
-	}	
-	}while(f!=x);
-	printf("算你nb");
-	
-	
+	int n ;
+	int f =1;
+	scanf("%d",&n);	
+		
+	while(n>0){
+	f*=n;		
+	n--;
+	}
+	/* for(i=1;i<=n;i++){
+		f*=i
+	} */
+	printf("%d",f);
 	return 0;
 }
