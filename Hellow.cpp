@@ -1,4 +1,4 @@
- #include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -10,7 +10,7 @@ int main()
 	f*=n; 		
 	n--;
 	}
-	/* for 循环的应用 */
+	/* for循环的应用 */
 	printf("%d",f);
 	return 0;
 }
