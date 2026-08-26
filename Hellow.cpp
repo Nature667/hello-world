@@ -1,16 +1,21 @@
-#include <stdio.h>
 
-int main()
+	#include <stdio.h>
+	 int main()
 {
-	int n ;
-	int f =1;
-	scanf("%d",&n); 	
-		
-	while(n>0){
-	f*=n; 		
-	n--;
+    int x;
+	int cnt=0;
+	int mask=1;
+	int i;
+    scanf("%d",&x);
+    while(x>0){
+		x/=10;
+		cnt++;
 	}
-	/* for循环的应用 */
-	printf("%d",f);
-	return 0;
+    //printf("%d",cnt);
+    for(i=1;i<cnt;i++){
+    	mask*=10;
+	}
+    printf("%d",mask);
+    
+    return 0;
 }
